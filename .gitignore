@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+dataset/
+models/
+registered_users/
+test_cases/
+*.db
+.venv/
+.DS_Store
